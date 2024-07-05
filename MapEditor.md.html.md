@@ -1,4 +1,4 @@
-[*Back to Index*](index.md.html)
+[*Back to Index*](home.md.html)
 
 # Map Editor
 
