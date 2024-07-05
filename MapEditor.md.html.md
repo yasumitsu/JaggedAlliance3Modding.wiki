@@ -1,4 +1,4 @@
-[*Back to Index*](home.md.html)
+[*Back to Index*](https://github.com/yasumitsu/JaggedAlliance3Modding/wiki)
 
 # Map Editor
 
